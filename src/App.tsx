@@ -7,7 +7,7 @@ import TransparencyTab from './components/TransparencyTab';
 import LoginView from './components/LoginView';
 import AdminView from './components/AdminView';
 import Chatbot from './components/Chatbot';
-import { SCHEMES_DATA } from './data/schemes';
+import { SCHEMES_DATA } from './data/schemes.ts';
 import { 
   CitizenProfile, 
   ApplicationRequest, 
